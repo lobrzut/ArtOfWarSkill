@@ -151,14 +151,10 @@ Or paste **only** `SKILL.md` as a system prompt — the thirteen axes in the fil
 
 ---
 
-## PL — szybka ściąga
+## Verify installation
 
-| Narzędzie | Ścieżka | Instalacja |
-|-----------|---------|------------|
-| Cursor | `~/.cursor/skills/art-of-war-skill/` | `.\install.ps1 -Target cursor` |
-| Claude Code | `~/.claude/skills/art-of-war-skill/` | `./install.sh claude` |
-| Antigravity | `~/.gemini/config/skills/` + `~/.agents/skills/` | `./install.sh antigravity` |
-| Brain MCP | przez `~/.claude/skills/` | `get_skill("art-of-war-skill")` |
-| Copilot | brak natywnego katalogu | wklej `SKILL.md` ręcznie |
+Restart the host after installing. Test with a strategic prompt, for example:
 
-Po instalacji zrestartuj hosta. Test: *„Mam negocjację z dostawcą — jak podejść strategicznie?”*
+> *"I have a supplier negotiation coming up — what's the strategic approach?"*
+
+The skill answers in your language (Polish and English triggers both work).

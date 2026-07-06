@@ -8,8 +8,9 @@ description: >-
   counsel: "strategia", "jak podejść do", "rada strategiczna", "konkurencja",
   "negocjacje", "rywal", "pozycjonowanie", "timing", "sztuka wojny",
   "art of war", "how should I approach this", "what's the strategic move".
-  Default: krótka mądrość — one insight + one concrete move (~80 words).
-  Full analysis only on expand triggers (rozwiń, deep dive, pełna analiza).
+  Default: short wisdom — one insight + one concrete move (~80 words).
+  Full analysis only on expand triggers (expand, deep dive, full analysis;
+  PL: rozwiń, pełna analiza).
   Answers in the user's own language.
 license: MIT
 ---

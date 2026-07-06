@@ -13,7 +13,7 @@ All notable changes to **Art of War Skill** are documented here.
   `~/.gemini/antigravity/skills/` (legacy)
 - `docs/INSTALL.md` — per-tool setup (Cursor, Claude Code, Antigravity, Brain MCP,
   Copilot paste, Codex, Gemini CLI)
-- README cross-tool table (EN + PL)
+- README cross-tool installation table
 - `.claude/README.md` — Claude Code install hint
 
 ### Changed
@@ -26,10 +26,10 @@ All notable changes to **Art of War Skill** are documented here.
 ### Added
 
 - Initial release of **Art of War Skill** (`art-of-war-skill`) strategic counsel skill
-- Five-move counsel method (Rozpoznanie → Bilans → Ułożenie → Obejście → Dowództwo)
+- Five-move counsel method (Recognition → Balance → Position → Circumvention → Command)
 - Thirteen strategic axes with modern application per axis
-- Brevity-first default output (*krótka mądrość* — ~80 words, one insight + one move)
-- Expand mode on explicit trigger (*rozwiń*, *deep dive*, *pełna analiza*)
+- Brevity-first default output (*short wisdom* — ~80 words, one insight + one move)
+- Expand mode on explicit trigger (*expand*, *deep dive*, *full analysis*; also PL: *rozwiń*, *pełna analiza*)
 - Boundaries section (ethical limits, legal disclaimer)
 - Follow-up sessions guidance
 - MCP progressive disclosure note

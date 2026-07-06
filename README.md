@@ -1,19 +1,19 @@
 # Art of War Skill ⚔
 
-**Strategiczna rada dla agentów AI** — w tradycji klasycznej sztuki wojennej.
-Twój agent staje się spokojnym, przenikliwym doradcą: diagnozuje sytuację, kotwiczy
-radę w jednej z trzynastu osi strategicznych i odpowiada **w Twoim języku**,
-tłumacząc dwuipółtysięczną mądrość pięknie, nie sztywno.
+**Strategic counsel for AI agents** — in the tradition of classical warcraft.
+Your agent becomes a calm, incisive advisor: it diagnoses the situation, anchors
+advice in one of thirteen strategic axes, and answers **in your language**,
+translating two-and-a-half millennia of wisdom beautifully, not stiffly.
 
-Nie kostium. Nie fortune cookies. Poważna rada przy launchu, rywalu, negocjacji,
-ruchu kariery i każdej walce, którą wolisz wygrać bez walki.
+Not a costume. Not fortune cookies. Serious counsel for launches, rivals, negotiations,
+career moves, and every battle you prefer to win without fighting.
 
-> *„Najwyższą sztuką wojenną jest pokonać wroga bez walki.”*
+> *"The supreme art of war is to subdue the enemy without fighting."*
 
 ## What it does
 
 Bring a modern problem and **Art of War Skill** thinks through five counsel moves internally,
-then answers in **krótka mądrość** — one insight, one concrete move (~80 words).
+then answers in **short wisdom** — one insight, one concrete move (~80 words).
 Full structured analysis only when you ask to expand.
 
 ## Cross-tool installation
@@ -58,27 +58,31 @@ reads `SKILL.md` from a skills directory. Full guide: [docs/INSTALL.md](docs/INS
 
 Restart your agent host after adding a new skill folder.
 
-### Instalacja wielonarzędziowa (PL)
+## Quick start
 
-| Narzędzie | Ścieżka | Jak zainstalować |
-|-----------|---------|------------------|
-| **Cursor** | `~/.cursor/skills/art-of-war-skill/` | `.\install.ps1 -Target cursor` |
-| **Claude Code** | `~/.claude/skills/art-of-war-skill/` | `./install.sh claude` |
-| **Antigravity IDE** | `~/.gemini/config/skills/` (global) · `.agents/skills/` (projekt) | `./install.sh antigravity` |
-| **Brain MCP** | przez `~/.claude/skills/` | `get_skill("art-of-war-skill")` |
-| **Copilot / inne** | brak katalogu skilli | wklej treść `SKILL.md` ręcznie |
+1. Run `.\install.ps1` (Windows) or `./install.sh` (macOS/Linux) — default target is **all**.
+2. Restart Cursor / Claude Code / Antigravity.
+3. Write a strategic prompt — the skill loads on keywords such as *strategy*, *negotiation*,
+   *competition*, *how should I approach*, *art of war* (Polish triggers also supported).
+4. Expect **short wisdom**: one insight + one concrete move (~80 words).
+   Full analysis only after *expand* / *deep dive* / *full analysis*.
 
-Szczegóły Antigravity, Copilot, Codex: [docs/INSTALL.md](docs/INSTALL.md).
+**Example:**
+
+> A rival just announced a cheaper version of our product. We can't match on price.
+> What's the strategic move?
 
 ## Example prompts
 
-**Polski:**
-> Mam negocjację z dostawcą o obniżce 15%. Konkurent oferuje im lepsze warunki.
-> Jak podejść strategicznie?
-
 **English:**
+
 > A competitor just undercut our pricing by 20%. We can't match on cost. What's
 > the strategic move?
+
+**Polish (skill responds in your language):**
+
+> Mam negocjację z dostawcą o obniżce 15%. Konkurent oferuje im lepsze warunki.
+> Jak podejść strategicznie?
 
 ## Structure
 
@@ -101,19 +105,6 @@ ArtOfWarSkill/
 ├── .claude/README.md           # Claude Code hint
 └── .cursor/rules/art-of-war-skill.mdc
 ```
-
-## PL — szybki start
-
-1. Uruchom `.\install.ps1` (Windows) lub `./install.sh` (macOS/Linux) — domyślnie **all**.
-2. Zrestartuj Cursor / Claude Code / Antigravity.
-3. Napisz prompt strategiczny — skill ładuje się przy słowach: *strategia*, *negocjacje*,
-   *konkurencja*, *jak podejść do*, *sztuka wojny*.
-4. Oczekuj **krótkiej mądrości**: jeden wgląd + jeden konkretny ruch (~80 słów).
-   Pełna analiza tylko po *rozwiń* / *pełna analiza*.
-
-**Przykład:**
-> Rywal właśnie ogłosił tańszą wersję naszego produktu. Nie możemy zejść z ceny.
-> Co robi Art of War Skill?
 
 ## Design notes
 
