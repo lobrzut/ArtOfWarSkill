@@ -1,0 +1,54 @@
+name: Validate skill
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check SKILL.md frontmatter
+        run: |
+          python3 << 'PY'
+          import re, sys, pathlib
+          skill = pathlib.Path("SKILL.md").read_text(encoding="utf-8")
+          if not skill.startswith("---"):
+              sys.exit("SKILL.md must start with YAML frontmatter")
+          end = skill.index("---", 3)
+          fm = skill[3:end]
+          required = ["name:", "description:", "version:"]
+          for key in required:
+              if key not in fm:
+                  sys.exit(f"Missing frontmatter key: {key}")
+          if "art-of-war-skill" not in fm:
+              sys.exit("Frontmatter name must be art-of-war-skill")
+          banned = ["mentor-suntzu", "cichy-general", "Cichy Generał", "for this user", "Polish for this user"]
+          for phrase in banned:
+              if phrase.lower() in skill.lower():
+                  sys.exit(f"Banned phrase found: {phrase}")
+          lines = skill.count("\n") + 1
+          if lines > 500:
+              sys.exit(f"SKILL.md too long: {lines} lines (max 500)")
+          print(f"OK: {lines} lines, frontmatter valid")
+          PY
+
+      - name: Check required files exist
+        run: |
+          for f in README.md CHANGELOG.md LICENSE references/art-of-war.md \
+                   references/chapter-routing.md examples/pl-negotiation.md \
+                   examples/en-launch.md evals/prompts.json; do
+            test -f "$f" || { echo "Missing: $f"; exit 1; }
+          done
+          echo "All required files present"
+
+      - name: Check internal links in SKILL.md
+        run: |
+          grep -oE 'references/[a-z-]+\.md' SKILL.md | sort -u | while read link; do
+            test -f "$link" || { echo "Broken link: $link"; exit 1; }
+          done
+          echo "Links OK"

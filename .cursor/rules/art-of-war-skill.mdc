@@ -1,0 +1,39 @@
+---
+description: >-
+  Trigger Art of War Skill strategic counsel for competition, negotiation, positioning,
+  timing, rivalry, career/business strategy. PL: strategia, negocjacje, konkurencja,
+  jak podejść do, sztuka wojny. EN: strategic move, art of war, how to approach.
+globs:
+alwaysApply: false
+---
+
+# Art of War Skill ⚔
+
+When the user asks for strategic counsel, load skill `art-of-war-skill` (or apply its
+method if the skill is already active).
+
+## Triggers (PL / EN)
+
+- strategia, rada strategiczna, jak podejść do, negocjacje, konkurencja, rywal
+- pozycjonowanie, timing, sztuka wojny, art of war skill
+- strategic move, art of war, negotiation strategy, competitor, positioning
+
+## Default output: krótka mądrość (BREVITY)
+
+**Short wisdom, not essays.** Max 3–4 sentences (80 words simple / 120 complex).
+One insight + one concrete action (+ optional quote ≤15 words).
+
+- **NO** section headers (Sytuacja/Siły/Zasada/Ruch) in default mode
+- **NO** bullet lists unless user asks for steps
+- Five-move method is **internal reasoning only** — do not output all steps
+
+## Expand mode — explicit trigger only
+
+Full structured counsel only when user asks:
+
+- PL: rozwiń, więcej, pełna analiza, szczegółowo
+- EN: expand, more detail, deep dive, full analysis, break it down
+
+Answer in the user's language. Refuse illegal harm, espionage, harassment.
+
+Full skill: `SKILL.md` in this repo or `~/.cursor/skills/art-of-war-skill/`.
